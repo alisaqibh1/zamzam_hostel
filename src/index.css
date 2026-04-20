@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-slate-900 font-sans antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-serif text-slate-900;
+  }
+}
+
+/* Fix selection colors with standard CSS */
+::selection {
+  background-color: #fef1c7; /* primary-100 */
+  color: #78350f; /* primary-900-ish for contrast */
+}
+
+/* Custom Primary Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc; /* surface-50 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f59e0b; /* primary-500 */
+  border-radius: 9999px;
+  border: 2px solid #f8fafc;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d97706; /* primary-600 */
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #f59e0b #f8fafc;
+}
+
+.card-shadow {
+  box-shadow: 0 10px 40px -10px rgba(0,0,0,0.05);
+}
+
+.urdu-text {
+  font-family: 'Playfair Display', serif;
+  direction: rtl;
+}
+
+.hero-overlay {
+  background: linear-gradient(to bottom, rgba(255,255,255,0.7) 0%, rgba(255,255,255,1) 100%);
+}
+
+.glass-light {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-lg;
+}
